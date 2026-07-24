@@ -1,2 +1,1 @@
-# PROYECTO-HONDURAS-PROGRAMOVIL1
-PROYECTO FINAL POR FERNANDO FU, ALLYSSON MALDONADO, ADELA ENAMORADO, OBED LAMBUR, JURGEN LAMBUR
+Aplicación móvil informativa sobre Honduras desarrollada en Kotlin y Android Studio, con contenido interactivo y almacenamiento de aportes en base de datos.
